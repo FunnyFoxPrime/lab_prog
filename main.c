@@ -1,3 +1,4 @@
+/* Laboratory work 12: Git test update */
 #include <stdio.h>
 #include "calculate.h"
 
